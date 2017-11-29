@@ -1,4 +1,4 @@
-This wiki to show my solution for HackerRank problem [[https://www.hackerrank.com/challenges/cavity-map/copy-from/34929024][Cavity Map]]
+This wiki to show my solution for HackerRank problem [[https://www.hackerrank.com/challenges/cavity-map][Cavity Map]]
 
 *** Solution steps: 
 + While problem state that cell must not in the border, so first step is add the first row as is
