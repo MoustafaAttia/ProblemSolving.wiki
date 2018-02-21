@@ -9,3 +9,6 @@ Here is list of my solutions with problem solving
 
 ### LeetCode problems solutions :
 + [Find the Difference](https://github.com/MoustafaAttia/ProblemSolving/wiki/Find-the-Difference) 
+
+### Algorithms
++ [Longest Common Subsequence - space-optimized C++](https://github.com/MoustafaAttia/ProblemSolving/wiki/Longest-Common-Subsequence---space-optimized)
