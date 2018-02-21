@@ -5,6 +5,8 @@ while actually we need only last two rows to compare lengths. so we will replace
 
 While n is min(string1.length,string2.length)
 
+code in C++:
+
 #+BEGIN_EXAMPLE
 int LCS_SpaceOptimized(string s1, string s2){
 	int n = min(s1.length(),s2.length());
